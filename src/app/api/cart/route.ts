@@ -1,0 +1,1 @@
+import { ok } from "@/lib/api-response";export async function GET(){return ok({items:[],subtotal:0,discount:0,total:0,currency:"USD"})}export async function POST(req:Request){return ok({message:"Panier mis à jour",cart:await req.json()},{status:201})}

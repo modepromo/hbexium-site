@@ -1,0 +1,1 @@
+import { ok, fail } from "@/lib/api-response";import { auth } from "@/lib/auth";import { canAccessAdmin } from "@/lib/rbac";import { getAdminStats } from "@/server/services/metrics.service";export async function GET(){const s=await auth();if(!canAccessAdmin((s?.user as any)?.role))return fail("Forbidden",403);return ok(await getAdminStats())}

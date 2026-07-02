@@ -1,0 +1,1 @@
+import { prisma } from "@/lib/prisma";export async function getAdminStats(){const [users,orders,tickets,invoices]=await Promise.all([prisma.user.count(),prisma.order.count(),prisma.ticket.count(),prisma.invoice.count()]).catch(()=>[0,0,0,0]);return {users,orders,tickets,invoices,uptime:"99.9%",mrr:0}}

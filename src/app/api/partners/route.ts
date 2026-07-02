@@ -1,0 +1,1 @@
+import { ok } from "@/lib/api-response";export async function GET(){return ok({resource:"partners",items:[]})}export async function POST(req:Request){return ok({resource:"partners",received:await req.json().catch(()=>{})} ,{status:201})}

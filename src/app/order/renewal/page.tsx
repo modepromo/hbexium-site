@@ -1,0 +1,1 @@
+import { PremiumCard } from "@/components/ui/card"; export default function Page(){return <main className="container-premium py-24"><PremiumCard><h1 className="text-4xl font-black">Commande — Renouvellement</h1><p className="mt-3 text-white/55">Étape du tunnel de commande HBexium.</p></PremiumCard></main>}
